@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grama City F.C. | Site Oficial</title>
+    <style>
+        /* Inspirado na paleta de cores do Grama City e estrutura do Flamengo */
+        :root {
+            --azul-lobo: #0033aa; /* Azul do seu escudo */
+            --branco: #ffffff;
+            --cinza-fundo: #f4f4f4; /* Fundo padrão do site do Flamengo */
+            --preto-texto: #333333;
+        }
+
+        body { font-family: 'Arial', sans-serif; margin: 0; padding: 0; background-color: var(--cinza-fundo); color: var(--preto-texto); }
+
+        /* CABEÇALHO ESTILO CRF */
+        header { background-color: var(--branco); border-bottom: 4px solid var(--azul-lobo); padding: 10px 5%; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 1000; }
+        .logo-area { display: flex; align-items: center; }
+        .logo-area img { height: 80px; margin-right: 15px; }
+        
+        nav ul { list-style: none; display: flex; margin: 0; padding: 0; }
+        nav ul li { margin: 0 15px; }
+        nav ul li a { text-decoration: none; color: var(--preto-texto); font-weight: bold; text-transform: uppercase; font-size: 14px; }
+        nav ul li a:hover { color: var(--azul-lobo); }
+
+        /* BANNER PRINCIPAL */
+        .hero { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1200x500'); /* Troque pela foto do time */
+                background-size: cover; background-position: center; height: 400px; display: flex; align-items: center; justify-content: center; color: white; text-align: center; }
+        .hero h1 { font-size: 3rem; margin: 0; text-shadow: 2px 2px 4px rgba(0,0,0,0.7); }
+
+        /* CONTEÚDO */
+        .container { max-width: 1100px; margin: 20px auto; padding: 20px; display: grid; grid-template-columns: 2fr 1fr; gap: 20px; }
+
+        /* NOTÍCIAS */
+        .noticia-principal { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .badge-federado { background: var(--azul-lobo); color: white; padding: 5px 10px; font-size: 12px; font-weight: bold; border-radius: 4px; }
+
+        /* WIDGET JOGO (IGUAL DO FLA) */
+        .match-center { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center; }
+        .match-center h3 { border-bottom: 2px solid var(--azul-lobo); padding-bottom: 10px; margin-top: 0; }
+        .confronto { display: flex; justify-content: space-around; align-items: center; margin: 20px 0; }
+        .escudo-v { width: 60px; height: 60px; }
+
+        /* RODAPÉ */
+        footer { background: var(--azul-lobo); color: white; padding: 40px 5%; text-align: center; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-area">
+        <img src="GRAMA-CITY.jpg" alt="Logo Grama City">
+        <div>
+            <strong style="font-size: 1.2rem; color: var(--azul-lobo);">GRAMA CITY F.C.</strong><br>
+            <small>Pioneiro de Frontin</small>
+        </div>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="#">Início</a></li>
+            <li><a href="#">Futsal</a></li>
+            <li><a href="#">História</a></li>
+            <li><a href="#">Galeria</a></li>
+            <li><a href="#">Sócio-Lobo</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <span class="badge-federado">DESDE 2017</span>
+        <h1>O PRIMEIRO TIME FEDERADO DE PAULO DE FRONTIN</h1>
+    </div>
+</section>
+
+<div class="container">
+    <main>
+        <article class="noticia-principal">
+            <span class="badge-federado">HISTÓRICO</span>
+            <h2>Grama City F.C. coloca a cidade no mapa do futsal profissional</h2>
+            <p>Após anos de dedicação, o time do Lobo oficializa sua federação, tornando-se a primeira instituição esportiva de Engenheiro Paulo de Frontin a alcançar este patamar.</p>
+            <img src="https://via.placeholder.com/700x350" alt="Treino do time" style="width: 100%; border-radius: 5px;">
+        </article>
+    </main>
+
+    <aside>
+        <section class="match-center">
+            <h3>PRÓXIMO JOGO</h3>
+            <div class="confronto">
+                <div><img src="GRAMA-CITY.jpg" class="escudo-v"><br><strong>GRAMA</strong></div>
+                <div>X</div>
+                <div><img src="https://via.placeholder.com/60px" class="escudo-v"><br><strong>ADVERSÁRIO</strong></div>
+            </div>
+            <p>📅 22/02 - 20:30h<br>📍 Ginásio Municipal</p>
+            <button style="background: var(--azul-lobo); color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer;">VER INGRESSOS</button>
+        </section>
+    </aside>
+</div>
+
+<footer>
+    <p><strong>GRAMA CITY FUTEBOL CLUBE</strong></p>
+    <p>Engenheiro Paulo de Frontin - Rio de Janeiro</p>
+    <div style="margin-top: 20px; opacity: 0.7;">
+        © 2026 Site Oficial inspirado no layout CRF. Todos os direitos reservados.
+    </div>
+</footer>
+
+</body>
+</html>
